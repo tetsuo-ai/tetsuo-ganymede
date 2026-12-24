@@ -14,10 +14,12 @@ A Python SDK for interacting with Jupiter Protocol on Solana. This SDK provides 
 
 ## Installation
 
-Install the package using pip:
+The SDK is not on PyPI. Get it from this repository:
 
 ```bash
-pip install tetsuo-ganymede
+git clone https://github.com/tetsuo-ai/tetsuo-ganymede
+cd tetsuo-ganymede
+pip install -r requirements.txt
 ```
 
 ## Quick Start
